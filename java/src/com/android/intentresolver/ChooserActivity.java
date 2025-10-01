@@ -1344,9 +1344,9 @@ public class ChooserActivity extends ResolverActivity implements
                         ActivityOptions options = ActivityOptions.makeSceneTransitionAnimation(
                             ChooserActivity.this, sharedElement, sharedElementName);
                         safelyStartActivityAsUser(
-                            targetInfo,
-                            UserHandle.of(UserHandle.myUserId()),
-                            options.toBundle());
+                                targetInfo,
+                                UserHandle.of(UserHandle.myUserId()),
+                                options.toBundle());
                         startFinishAnimation();
                     }
                 },
